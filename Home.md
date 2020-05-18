@@ -2,6 +2,7 @@ Welcome to the NatoursApp wiki!
 
 ## Current Status:
 Currently building the REST API
+Working on error handling right now
 
 ## Next:
 - Authentication, Authorization, Security
